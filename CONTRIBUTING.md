@@ -1,6 +1,6 @@
 # Contributing to the LaunchDarkly Server-Side SDK for Apex
 
-LaunchDarkly has published an [SDK contributor's guide](https://docs.launchdarkly.com/sdk/concepts/contributors-guide) that provides a detailed explanation of how our SDKs work. See below for additional information on how to contribute to this SDK.
+LaunchDarkly has published an [SDK contributor's guide](https://launchdarkly.com/docs/sdk/concepts/contributors-guide?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=growth&utm_content=apex_server_sdk_bridge_sse) that provides a detailed explanation of how our SDKs work. See below for additional information on how to contribute to this SDK.
 
 ## Submitting bug reports and feature requests
 
